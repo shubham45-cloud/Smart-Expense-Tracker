@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-950 text-slate-100 min-h-screen antialiased selection:bg-indigo-500 selection:text-white;
+  background-image: radial-gradient(circle at 50% 0%, #1e1b4b 0%, #020617 70%);
+}
+
+/* Glassmorphism custom design utility */
+.glass-panel {
+  @apply bg-slate-900/40 backdrop-blur-md border border-slate-800/60 shadow-xl rounded-2xl;
+}
